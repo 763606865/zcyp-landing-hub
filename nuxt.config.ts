@@ -7,6 +7,7 @@ export default defineNuxtConfig({
 		public: {
 			siteUrl: process.env.NUXT_PUBLIC_SITE_URL || 'http://localhost:3000',
 			apiBaseUrl: process.env.NUXT_PUBLIC_API_BASE_URL || '',
+			hecongChannelId: process.env.NUXT_PUBLIC_HECONG_CHANNEL_ID || '',
 		},
 	},
 	app: {
